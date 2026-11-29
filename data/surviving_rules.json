@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-11-28T21:38:05Z",
-    "evolved_rules_added": 43
+    "last_evolution": "2026-11-29T21:38:07Z",
+    "evolved_rules_added": 48
   },
   "rules": [
     {
@@ -14291,6 +14291,30 @@
     },
     {
       "features": [
+        "kw_agreement",
+        "questions_yes"
+      ],
+      "direction": "LONG",
+      "hold": 1,
+      "id": "c3de7e71034b",
+      "n_cond": 2,
+      "train_trades": 8,
+      "train_win_rate": 87.5,
+      "train_avg": 0.444,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 0.563,
+      "combined_score": 93.8,
+      "origin": "crossover",
+      "born_date": "2026-11-29",
+      "weight": 1.0,
+      "parents": [
+        "kw_agreement+kw_deal",
+        "is_friday+kw_interest_rate"
+      ]
+    },
+    {
+      "features": [
         "kw_signed",
         "kw_biden",
         "kw_ban"
@@ -14876,36 +14900,6 @@
       "parents": [
         "kw_ban+kw_president_of_the_united_states",
         "kw_deal+kw_inflation"
-      ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_interest_rate",
-        "kw_thank_you_for_your_attention",
-        "kw_economy"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "id": "b15839593fcc",
-      "n_cond": 3,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 1.285,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.848,
-      "combined_score": 91.7,
-      "origin": "crossover",
-      "born_date": "2026-04-19",
-      "weight": 1.0,
-      "parents": [
-        "kw_economy+open_trade",
-        "kw_interest_rate+kw_thank_you_for_your_attention"
       ],
       "learn_stats": {
         "correct": 0,

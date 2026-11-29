@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "prepared_at": "2026-11-28T21:38:18Z",
+  "date": "2026-11-29",
+  "prepared_at": "2026-11-29T21:38:20Z",
   "status": "PENDING",
   "model_performance": {
     "A1_tariff_bearish": {
@@ -109,33 +109,32 @@
     "signal_adjusted": 0
   },
   "evolution_latest": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "crossover": 16,
-    "mutation": 11,
+    "mutation": 16,
     "distill": 16,
-    "total_new": 43,
+    "total_new": 48,
     "total_rules_after": 600,
     "top_3": [
       {
         "features": [
-          "open_inflation",
-          "open_thank_you_for_your_attention"
+          "kw_agreement",
+          "questions_yes"
         ],
         "direction": "LONG",
-        "hold": 3,
-        "score": 91.7,
+        "hold": 1,
+        "score": 93.8,
         "origin": "crossover"
       },
       {
         "features": [
-          "questions_yes",
-          "kw_thank_you_for_your_attention",
-          "posts_11_20"
+          "kw_signed",
+          "kw_tariff"
         ],
         "direction": "LONG",
         "hold": 2,
-        "score": 91.2,
-        "origin": "crossover"
+        "score": 90.6,
+        "origin": "mutation_remove"
       },
       {
         "features": [

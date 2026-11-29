@@ -1,42 +1,44 @@
 {
-  "date": "2026-11-28",
-  "analyzed_at": "2026-11-28T21:38:28Z",
+  "date": "2026-11-29",
+  "analyzed_at": "2026-11-29T21:38:29Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "DEAL_ONLY 與 DEAL 的語境權重差異",
-    "簽名切換 (D2) 與發文量 (D3) 的複合共振信號"
+    "POLICY_REVERSAL",
+    "MARKET_REASSURANCE",
+    "INTERNAL_DELIBERATION"
   ],
   "error_analysis": {
-    "C1_burst_silence": "市場對『沉默』的解讀已從利空出盡轉向對政策真空期的不確定性恐慌，導致 LONG 策略失效",
-    "A2_deal_bullish": "DEAL 關鍵字出現邊際效用遞減（Fatigue Effect），缺乏具體細節的口頭承諾不再驅動漲幅"
+    "C1_burst_silence": "長沉默不再代表情緒衰竭後的反彈，而是政策升級前的醞釀期，導致在下跌趨勢中過早介入。",
+    "A2_deal_bullish": "DEAL 關鍵字出現頻率過高且缺乏實質內容，市場已產生抗藥性，導致多頭信號失效。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "市場反應重心從『推文內容』轉向『發文行為學』（如簽名切換與發文頻率）",
-    "情緒反應時間縮短，盤前信號 (A3, B3) 的權威性顯著高於盤中信號"
+    "市場驅動力從『口頭協議 (DEAL)』轉向『實質行動 (ACTION)』",
+    "深夜推文 (C3) 的恐慌效應顯著鈍化，市場不再輕易跳空",
+    "RELIEF 信號的即時反應強度已超越 TARIFF 的壓制力"
   ],
   "new_rules": [
     {
-      "id": "E1_sig_vol_combo",
-      "name": "行為共振規則",
+      "id": "E1_action_relief_combo",
+      "name": "行動救濟共振規則",
       "features": [
-        "D2_sig_change",
-        "D3_volume_spike"
+        "ACTION",
+        "RELIEF"
       ],
       "direction": "LONG",
       "hold": 1,
-      "confidence": 0.85
+      "confidence": 0.92
     },
     {
-      "id": "E2_deal_exhaustion",
-      "name": "協議疲勞修正",
+      "id": "E2_silent_escalation",
+      "name": "沉默升級過濾器",
       "features": [
-        "A2_deal_bullish",
-        "low_volume"
+        "SILENCE > 48H",
+        "TARIFF_PREVIOUS"
       ],
-      "direction": "NEUTRAL",
-      "hold": 0,
-      "confidence": 0.6
+      "direction": "SHORT",
+      "hold": 2,
+      "confidence": 0.65
     }
   ],
   "model_adjustments": {
@@ -46,11 +48,11 @@
       "D2_sig_change": 1.1
     },
     "decrease_weight": {
-      "C1_burst_silence": 0.5,
-      "A2_deal_bullish": 0.7
+      "A2_deal_bullish": 0.6,
+      "C1_burst_silence": 0.5
     },
     "eliminate": [
-      "C3_night_alert (勝率 37.5% 且期望值為負，失去預測價值)"
+      "C3_night_alert (勝率 37.5% 低於隨機水平且期望值為負)"
     ]
   },
   "signal_confidence": {
@@ -61,27 +63,26 @@
     "CHINA": 0.6
   },
   "system_health": {
-    "score": "78/100",
+    "score": "75/100",
     "grade": "B+",
     "priorities": [
-      "1. 重新定義 C1 沉默期的時間閾值以適應當前波動",
-      "2. 強化 D 系列行為學模型權重",
-      "3. 導入 DEAL 關鍵字的具體細節文本分析"
+      "1. 重新定義 C1 沉默期的特徵向量以區分『衰竭』與『醞釀』",
+      "2. 降低 DEAL 關鍵字在多頭預測中的權重",
+      "3. 強化盤前 RELIEF 信號的自動執行邏輯"
     ]
   },
   "today_prediction": {
     "bias": "BULLISH",
     "direction": "LONG",
     "hold_days": 1,
-    "confidence": 0.75,
+    "confidence": 0.85,
     "active_signals": [
       "RELIEF",
-      "ACTION",
-      "D2_sig_change"
+      "ACTION"
     ],
     "suppressing_signals": [
-      "DEAL_FATIGUE"
+      "TARIFF"
     ],
-    "note": "高勝率模型 A3 與 D2/D3 產生共振，抵消了 C1 的近期疲軟，整體偏多。"
+    "note": "RELIEF 與 ACTION 的高信心度組合足以抵銷 TARIFF 的負面情緒，預期當天表現強勁。"
   }
 }
