@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-11-29T21:38:07Z",
+    "last_evolution": "2026-12-01T04:33:03Z",
     "evolved_rules_added": 48
   },
   "rules": [
@@ -14311,7 +14311,12 @@
       "parents": [
         "kw_agreement+kw_deal",
         "is_friday+kw_interest_rate"
-      ]
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [

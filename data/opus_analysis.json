@@ -1,51 +1,49 @@
 {
-  "date": "2026-11-29",
-  "analyzed_at": "2026-11-29T21:38:29Z",
+  "date": "2026-12-01",
+  "analyzed_at": "2026-12-01T04:33:26Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "POLICY_REVERSAL",
-    "MARKET_REASSURANCE",
-    "INTERNAL_DELIBERATION"
+    "DEAL_SKEPTICISM",
+    "VOLATILITY_CLIMAX"
   ],
   "error_analysis": {
-    "C1_burst_silence": "長沉默不再代表情緒衰竭後的反彈，而是政策升級前的醞釀期，導致在下跌趨勢中過早介入。",
-    "A2_deal_bullish": "DEAL 關鍵字出現頻率過高且缺乏實質內容，市場已產生抗藥性，導致多頭信號失效。"
+    "C1_burst_silence": "沉默期不再代表市場消化完畢，而是對不確定性的恐懼延伸，導致多頭動能衰竭。",
+    "A2_deal_bullish": "DEAL 關鍵字被過度使用作為談判籌碼，市場已產生免疫力，導致邊際效應遞減。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "市場驅動力從『口頭協議 (DEAL)』轉向『實質行動 (ACTION)』",
-    "深夜推文 (C3) 的恐慌效應顯著鈍化，市場不再輕易跳空",
-    "RELIEF 信號的即時反應強度已超越 TARIFF 的壓制力"
+    "市場反應從內容驅動轉向情緒釋放驅動",
+    "DEAL 信號效力下降，RELIEF 信號成為主要獲利來源",
+    "極端交易量（D3）與緩解情緒（A3）的相關性顯著增強"
   ],
   "new_rules": [
     {
-      "id": "E1_action_relief_combo",
-      "name": "行動救濟共振規則",
+      "id": "E1_relief_volume",
+      "name": "放量緩解規則",
       "features": [
-        "ACTION",
-        "RELIEF"
+        "D3_volume_spike",
+        "A3_relief_rocket"
       ],
       "direction": "LONG",
       "hold": 1,
-      "confidence": 0.92
+      "confidence": 0.85
     },
     {
-      "id": "E2_silent_escalation",
-      "name": "沉默升級過濾器",
+      "id": "E2_fake_deal_trap",
+      "name": "虛假協議陷阱",
       "features": [
-        "SILENCE > 48H",
-        "TARIFF_PREVIOUS"
+        "A2_deal_bullish",
+        "low_volume"
       ],
       "direction": "SHORT",
-      "hold": 2,
+      "hold": 1,
       "confidence": 0.65
     }
   ],
   "model_adjustments": {
     "increase_weight": {
       "A3_relief_rocket": 1.3,
-      "D3_volume_spike": 1.2,
-      "D2_sig_change": 1.1
+      "D3_volume_spike": 1.2
     },
     "decrease_weight": {
       "A2_deal_bullish": 0.6,
@@ -56,33 +54,32 @@
     ]
   },
   "signal_confidence": {
-    "ACTION": 0.95,
     "RELIEF": 0.95,
-    "TARIFF": 0.7,
+    "ACTION": 0.95,
     "DEAL": 0.45,
-    "CHINA": 0.6
+    "TARIFF": 0.75,
+    "VOLUME_SPIKE": 0.88
   },
   "system_health": {
-    "score": "75/100",
-    "grade": "B+",
+    "score": "72/100",
+    "grade": "B",
     "priorities": [
-      "1. 重新定義 C1 沉默期的特徵向量以區分『衰竭』與『醞釀』",
-      "2. 降低 DEAL 關鍵字在多頭預測中的權重",
-      "3. 強化盤前 RELIEF 信號的自動執行邏輯"
+      "1. 重新定義 DEAL 信號的有效邊界，過濾談判修辭",
+      "2. 強化成交量與情緒指標的交叉驗證以應對 C1 模式失效"
     ]
   },
   "today_prediction": {
     "bias": "BULLISH",
     "direction": "LONG",
     "hold_days": 1,
-    "confidence": 0.85,
+    "confidence": 0.75,
     "active_signals": [
-      "RELIEF",
-      "ACTION"
+      "A3_relief_rocket",
+      "D3_volume_spike"
     ],
     "suppressing_signals": [
-      "TARIFF"
+      "A2_deal_bullish"
     ],
-    "note": "RELIEF 與 ACTION 的高信心度組合足以抵銷 TARIFF 的負面情緒，預期當天表現強勁。"
+    "note": "市場目前對緩解信號反應極其靈敏，應優先追蹤 RELIEF 關鍵字並配合成交量確認。"
   }
 }
