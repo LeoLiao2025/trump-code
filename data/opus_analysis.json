@@ -1,86 +1,87 @@
 {
-  "date": "2026-12-02",
-  "analyzed_at": "2026-12-02T12:21:12Z",
+  "date": "2026-12-03",
+  "analyzed_at": "2026-12-03T16:23:14Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "Official Proclamation vs Casual Tweet distinction",
-    "Macro-volatility correlation during silence periods"
+    "RELIEF_ACTION_COMBO",
+    "DEAL_FATIGUE_DIVERGENCE",
+    "VOLATILITY_SILENCE_TRAP"
   ],
   "error_analysis": {
-    "C1_burst_silence": "Market desensitization to silence periods during high macro volatility; silence no longer guarantees accumulation.",
-    "A2_deal_bullish": "Deal rhetoric fatigue; market now requires concrete legislative action rather than verbal intent."
+    "C1_burst_silence": "市場對『沉默』的解讀已從『利空出盡』轉向『政策真空期的不確定性恐慌』，導致在波動率高企時該信號失效。",
+    "A2_deal_bullish": "DEAL 關鍵字出現頻率過高導致邊際效應遞減，市場在未見具體條款前表現出審美疲勞與獲利了結。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "Shift from keyword-driven sentiment to structural patterns (Signature changes, Volume spikes)",
-    "Increased reliability of 'RELIEF' and 'ACTION' keywords over 'DEAL'"
+    "單一關鍵字效應減弱，轉向多重信號組合（如 RELIEF + ACTION）的共振反應。",
+    "深夜推文的負面衝擊力（C3）正在被市場韌性抵銷，但開盤跳空風險依然存在。"
   ],
   "new_rules": [
     {
-      "id": "E1_action_relief_synergy",
-      "name": "Action-Relief Combo",
+      "id": "E1_relief_action_synergy",
+      "name": "救濟行動共振規則",
       "features": [
-        "ACTION",
-        "RELIEF"
+        "RELIEF",
+        "ACTION"
       ],
       "direction": "LONG",
       "hold": 1,
       "confidence": 0.92
     },
     {
-      "id": "E2_sig_spike_convergence",
-      "name": "Signature-Volume Convergence",
+      "id": "E2_tariff_deal_pivot",
+      "name": "關稅轉協議轉折點",
       "features": [
-        "D2_sig_change",
-        "D3_volume_spike"
+        "TARIFF_3DAYS",
+        "DEAL_APPEAR"
       ],
       "direction": "LONG",
-      "hold": 2,
-      "confidence": 0.85
+      "hold": 3,
+      "confidence": 0.75
     }
   ],
   "model_adjustments": {
     "increase_weight": {
       "A3_relief_rocket": 1.3,
       "D3_volume_spike": 1.2,
-      "D2_sig_change": 1.2
+      "D2_sig_change": 1.1
     },
     "decrease_weight": {
-      "A2_deal_bullish": 0.6,
-      "C1_burst_silence": 0.5
+      "C1_burst_silence": 0.4,
+      "A2_deal_bullish": 0.6
     },
     "eliminate": [
-      "C3_night_alert (Win rate 37.5% is statistically detrimental)"
+      "C3_night_alert (勝率 37.5% 低於隨機水平且風險回報比極差)"
     ]
   },
   "signal_confidence": {
     "ACTION": 0.95,
     "RELIEF": 0.95,
-    "TARIFF": 0.7,
-    "DEAL": 0.55,
-    "CHINA": 0.6
+    "TARIFF": 0.75,
+    "DEAL": 0.5,
+    "CHINA": 0.65
   },
   "system_health": {
-    "score": "78/100",
-    "grade": "B+",
+    "score": "72/100",
+    "grade": "B",
     "priorities": [
-      "1. Recalibrate 'DEAL' signal to account for market fatigue",
-      "2. Integrate D2/D3 structural signals into the core execution engine"
+      "1. 修正 C1 規則，加入 VIX 指標作為過濾器",
+      "2. 強化 A3 與 B3 的權重以捕捉當前高勝率路徑",
+      "3. 監控 DEAL 關鍵字的衰減係數"
     ]
   },
   "today_prediction": {
     "bias": "BULLISH",
     "direction": "LONG",
     "hold_days": 1,
-    "confidence": 0.88,
+    "confidence": 0.85,
     "active_signals": [
       "RELIEF",
-      "ACTION",
-      "D2_sig_change"
+      "ACTION"
     ],
     "suppressing_signals": [
-      "TARIFF"
+      "DEAL_FATIGUE"
     ],
-    "note": "Strong synergy between RELIEF and ACTION signals suggests immediate upward momentum despite TARIFF pressure."
+    "note": "RELIEF 與 ACTION 的高信心度組合抵銷了 DEAL 的疲軟，短期看漲動力強勁。"
   }
 }
