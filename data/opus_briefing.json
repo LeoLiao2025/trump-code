@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "prepared_at": "2026-12-04T21:54:35Z",
+  "date": "2026-12-05",
+  "prepared_at": "2026-12-05T21:49:01Z",
   "status": "PENDING",
   "model_performance": {
     "A1_tariff_bearish": {
@@ -109,9 +109,9 @@
     "signal_adjusted": 0
   },
   "evolution_latest": {
-    "date": "2026-12-04",
-    "crossover": 15,
-    "mutation": 16,
+    "date": "2026-12-05",
+    "crossover": 16,
+    "mutation": 15,
     "distill": 16,
     "total_new": 47,
     "total_rules_after": 600,
@@ -128,23 +128,23 @@
       },
       {
         "features": [
-          "open_china",
-          "kw_inflation"
+          "kw_jobs",
+          "is_friday"
         ],
         "direction": "LONG",
-        "hold": 3,
-        "score": 87.5,
+        "hold": 1,
+        "score": 88.5,
         "origin": "crossover"
       },
       {
         "features": [
-          "open_ban",
-          "open_thank_you_for_your_attention"
+          "kw_beautiful",
+          "volume_falling_3d"
         ],
         "direction": "LONG",
         "hold": 2,
         "score": 87.5,
-        "origin": "crossover"
+        "origin": "mutation_remove"
       }
     ]
   },
