@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "prepared_at": "2026-12-05T21:49:01Z",
+  "date": "2026-12-06",
+  "prepared_at": "2026-12-06T21:41:28Z",
   "status": "PENDING",
   "model_performance": {
     "A1_tariff_bearish": {
@@ -109,13 +109,23 @@
     "signal_adjusted": 0
   },
   "evolution_latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "crossover": 16,
-    "mutation": 15,
+    "mutation": 16,
     "distill": 16,
-    "total_new": 47,
+    "total_new": 48,
     "total_rules_after": 600,
     "top_3": [
+      {
+        "features": [
+          "volume_falling_3d",
+          "open_trade"
+        ],
+        "direction": "LONG",
+        "hold": 3,
+        "score": 91.7,
+        "origin": "crossover"
+      },
       {
         "features": [
           "kw_interest_rate",
@@ -128,18 +138,8 @@
       },
       {
         "features": [
-          "kw_jobs",
+          "kw_signed",
           "is_friday"
-        ],
-        "direction": "LONG",
-        "hold": 1,
-        "score": 88.5,
-        "origin": "crossover"
-      },
-      {
-        "features": [
-          "kw_beautiful",
-          "volume_falling_3d"
         ],
         "direction": "LONG",
         "hold": 2,
@@ -160,7 +160,7 @@
     "DEAL_ONLY": 0.65
   },
   "prediction_market": {
-    "date": "2026-12-03",
+    "date": "2026-12-06",
     "signals": [
       "IRAN"
     ],
