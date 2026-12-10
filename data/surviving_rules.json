@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-09T00:35:55Z",
-    "evolved_rules_added": 43
+    "last_evolution": "2026-12-10T04:58:07Z",
+    "evolved_rules_added": 45
   },
   "rules": [
     {
@@ -13313,7 +13313,12 @@
       "origin": "mutation_replace",
       "born_date": "2026-12-09",
       "weight": 1.0,
-      "parent": "kw_dow_2plus+kw_interest_rate+kw_thank_you_for_your_attention"
+      "parent": "kw_dow_2plus+kw_interest_rate+kw_thank_you_for_your_attention",
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [
