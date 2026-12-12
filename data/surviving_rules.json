@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-11T07:01:39Z",
-    "evolved_rules_added": 43
+    "last_evolution": "2026-12-12T06:59:28Z",
+    "evolved_rules_added": 45
   },
   "rules": [
     {
@@ -13675,6 +13675,32 @@
     },
     {
       "features": [
+        "kw_thank_you_for_your_attention",
+        "open_tariff",
+        "open_trade",
+        "kw_wonderful"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "a5612cc3468a",
+      "n_cond": 4,
+      "train_trades": 9,
+      "train_win_rate": 88.9,
+      "train_avg": 1.925,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 0.633,
+      "combined_score": 94.4,
+      "origin": "crossover",
+      "born_date": "2026-12-12",
+      "weight": 1.0,
+      "parents": [
+        "kw_interest_rate+kw_thank_you_for_your_attention",
+        "kw_wonderful+open_trade"
+      ]
+    },
+    {
+      "features": [
         "open_energy",
         "kw_thank_you_for_your_attention"
       ],
@@ -14871,37 +14897,6 @@
       "parents": [
         "both_tariff_and_deal+kw_tariffs",
         "kw_inflation+kw_trillion"
-      ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_corrupt",
-        "kw_beautiful",
-        "kw_tariff",
-        "kw_economy"
-      ],
-      "direction": "LONG",
-      "hold": 3,
-      "id": "8d6c7787c3cf",
-      "n_cond": 4,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 1.092,
-      "test_trades": 4,
-      "test_win_rate": 100.0,
-      "test_avg": 0.526,
-      "combined_score": 91.7,
-      "origin": "crossover",
-      "born_date": "2026-04-14",
-      "weight": 1.0,
-      "parents": [
-        "is_friday+kw_corrupt",
-        "kw_beautiful+kw_economy"
       ],
       "learn_stats": {
         "correct": 0,
