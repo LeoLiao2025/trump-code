@@ -1,60 +1,61 @@
 {
-  "date": "2026-12-13",
-  "analyzed_at": "2026-12-13T05:33:58Z",
+  "date": "2026-12-14",
+  "analyzed_at": "2026-12-14T04:54:49Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "Macro_Volatility_Override",
-    "Pre_Market_Sentiment_Decoupling"
+    "NEGOTIATION",
+    "WIN-WIN",
+    "MARKET_STABILITY"
   ],
   "error_analysis": {
-    "C1_burst_silence": "在極端波動市況下，長沉默被市場解讀為政策真空期的不確定性，而非情緒冷卻後的反彈信號。",
-    "A2_deal_bullish": "DEAL 關鍵字在空頭趨勢中出現邊際效用遞減，市場將其視為缺乏實質支撐的口頭干預。"
+    "C1_burst_silence": "市場將長沉默解讀為政策真空期的不確定性，而非情緒冷卻，導致在波動市中形成多頭陷阱。",
+    "A2_deal_bullish": "DEAL 關鍵字出現邊際效應遞減，市場反應已轉向「利多出盡」的獲利了結模式。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "市場反應重心從口頭協議 (DEAL) 轉向實質行動 (ACTION) 與救濟聲明 (RELIEF)。",
-    "深夜推文 (C3) 的恐慌效應正在鈍化，盤前情緒 (B3) 的主導地位上升。"
+    "市場反應邏輯從「內容導向」轉向「結構導向」，發文頻率與簽名切換的權重已超越單一關鍵字。",
+    "DEAL 關鍵字的看漲效應正在失效，轉變為短期震盪信號。"
   ],
   "new_rules": [
     {
-      "id": "E1_action_relief_sync",
-      "name": "行動救濟同步共振",
+      "id": "E1_sig_vol_spike",
+      "name": "簽名切換伴隨發文暴增",
       "features": [
-        "ACTION",
-        "RELIEF",
-        "PRE_MARKET"
+        "D2_sig_change",
+        "D3_volume_spike"
       ],
       "direction": "LONG",
       "hold": 1,
-      "confidence": 0.88
+      "confidence": 0.85
     }
   ],
   "model_adjustments": {
     "increase_weight": {
-      "A3_relief_rocket": 1.25,
-      "D3_volume_spike": 1.15
+      "A3_relief_rocket": 1.3,
+      "D3_volume_spike": 1.2,
+      "D2_sig_change": 1.2
     },
     "decrease_weight": {
-      "A2_deal_bullish": 0.7,
-      "C1_burst_silence": 0.65
+      "A2_deal_bullish": 0.6,
+      "C1_burst_silence": 0.5
     },
     "eliminate": [
-      "C3_night_alert (勝率 37.5% 低於隨機水平，且信號捕捉滯後)"
+      "C3_night_alert (勝率 37.5% 且期望值為負，不具備參考價值)"
     ]
   },
   "signal_confidence": {
     "ACTION": 0.95,
     "RELIEF": 0.95,
     "TARIFF": 0.7,
-    "DEAL": 0.55,
+    "DEAL": 0.45,
     "CHINA": 0.6
   },
   "system_health": {
-    "score": "76/100",
+    "score": "75/100",
     "grade": "B+",
     "priorities": [
-      "1. 重新定義 C1 模型的沉默期閾值以適應高波動環境",
-      "2. 整合 D2 簽名切換信號至 A3 預測路徑中"
+      "1. 重新校準 C1 與 A2 模型之觸發閾值，引入市場波動率過濾器",
+      "2. 強化結構性信號（發文量與簽名）的權重分配"
     ]
   },
   "today_prediction": {
@@ -63,12 +64,12 @@
     "hold_days": 1,
     "confidence": 0.82,
     "active_signals": [
-      "RELIEF",
-      "ACTION"
+      "A3_relief_rocket",
+      "D3_volume_spike"
     ],
     "suppressing_signals": [
-      "TARIFF_ONLY"
+      "A2_deal_bullish"
     ],
-    "note": "高信心度信號 RELIEF 與 ACTION 齊發，足以抵消關稅帶來的短期壓制。"
+    "note": "高勝率結構信號 A3 與 D3 同步觸發，足以抵銷 DEAL 關鍵字的疲軟表現。"
   }
 }
