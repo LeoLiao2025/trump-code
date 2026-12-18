@@ -1,31 +1,42 @@
 {
-  "date": "2026-12-17",
-  "analyzed_at": "2026-12-17T18:54:14Z",
+  "date": "2026-12-18",
+  "analyzed_at": "2026-12-18T18:43:39Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "SANCTIONS_ESCALATION",
-    "MARKET_CLOSE_TWEET_DELAY"
+    "DEAL_DECOY (虛假協議信號)",
+    "META_SIGNATURE_FLIP (簽名元數據翻轉)"
   ],
   "error_analysis": {
-    "C1_burst_silence": "市場在長期沉默後對不確定性的恐懼超過了對利空出盡的預期，導致沉默期被解讀為醞釀更大風暴。",
-    "A2_deal_bullish": "DEAL 關鍵字出現邊際效用遞減，市場將其視為已反映利多（Priced in）或單純的談判籌碼。"
+    "C1_burst_silence": "市場對『沉默』的解讀已從『利多醞釀』轉向『政策僵局恐慌』，導致長沉默後的做多策略失效。",
+    "A2_deal_bullish": "DEAL 關鍵字出現邊際效應遞減，市場進入『利多出盡』模式，或該詞彙被用於描述負面協議進度。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "從單純關鍵字驅動轉向行為元數據驅動（如發文量與簽名切換）",
-    "DEAL 相關信號的市場反應鈍化，RELIEF 相關信號成為最強動能"
+    "市場反應重心從『推文內容』轉移至『發文行為學』（如 D2/D3 模型的高勝率）",
+    "DEAL 關鍵字的看漲可靠性大幅下降，轉向中性甚至看跌"
   ],
   "new_rules": [
     {
-      "id": "E1_sig_vol_combo",
-      "name": "簽名切換與量能共振",
+      "id": "E1_meta_vol_combo",
+      "name": "元數據暴增共振規則",
       "features": [
-        "D2_sig_change",
-        "D3_volume_spike"
+        "D3_volume_spike",
+        "D2_sig_change"
       ],
       "direction": "LONG",
       "hold": 1,
       "confidence": 0.85
+    },
+    {
+      "id": "E2_deal_exhaustion",
+      "name": "協議疲勞規則",
+      "features": [
+        "A2_deal_bullish",
+        "C2_brag_top"
+      ],
+      "direction": "SHORT",
+      "hold": 1,
+      "confidence": 0.65
     }
   ],
   "model_adjustments": {
@@ -35,26 +46,27 @@
       "D2_sig_change": 1.2
     },
     "decrease_weight": {
-      "A2_deal_bullish": 0.7,
-      "C2_brag_top": 0.6
+      "A2_deal_bullish": 0.6,
+      "C1_burst_silence": 0.7
     },
     "eliminate": [
-      "C3_night_alert (勝率低於 40% 且期望值為負)"
+      "C3_night_alert (勝率低於 40% 且樣本數過少，缺乏統計顯著性)"
     ]
   },
   "signal_confidence": {
     "ACTION": 0.95,
     "RELIEF": 0.95,
     "TARIFF": 0.7,
-    "DEAL": 0.5,
+    "DEAL": 0.45,
     "CHINA": 0.6
   },
   "system_health": {
-    "score": "78/100",
-    "grade": "B+",
+    "score": "72/100",
+    "grade": "B",
     "priorities": [
-      "1. 強化元數據（Metadata）特徵權重",
-      "2. 重新定義 C1 沉默期的有效時間閾值"
+      "1. 重新校準 C1 模型，引入市場情緒過濾器",
+      "2. 強化 D 系列行為學模型的權重分配",
+      "3. 調查 DEAL 關鍵字在負面語境下的出現頻率"
     ]
   },
   "today_prediction": {
@@ -64,11 +76,11 @@
     "confidence": 0.75,
     "active_signals": [
       "A3_relief_rocket",
-      "D2_sig_change"
+      "D3_volume_spike"
     ],
     "suppressing_signals": [
-      "A2_deal_bullish"
+      "A2_deal_bullish_decay"
     ],
-    "note": "行為模式信號（簽名與量能）強烈支持看多，抵消了關鍵字疲軟的影響。"
+    "note": "儘管 DEAL 信號疲軟，但 A3 與 D3 的高勝率組合顯示盤前情緒與發文量暴增具備強大支撐。"
   }
 }
