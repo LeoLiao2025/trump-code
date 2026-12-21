@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-20",
-  "analyzed_at": "2026-12-20T18:14:01Z",
+  "date": "2026-12-21",
+  "analyzed_at": "2026-12-21T22:00:16Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "TAX_CUT_HINT",
-    "INFRASTRUCTURE_PUSH"
+    "POLICY_PIVOT",
+    "MARKET_REASSURANCE"
   ],
   "error_analysis": {
-    "C1_burst_silence": "市場對沉默期的解讀已從「利空出盡」轉向「不確定性增加」，導致長沉默後的做多邏輯在宏觀下行期失效。",
-    "A2_deal_bullish": "DEAL 關鍵字出現頻率過高導致邊際效用遞減，市場對缺乏細節的口頭協議產生免疫力。"
+    "C1_burst_silence": "市場對『沉默期』的解讀已從『冷靜期』轉向『政策不確定性醞釀期』，導致預期落空後的劇烈回檔。",
+    "A2_deal_bullish": "DEAL 關鍵字出現頻率過高導致邊際效用遞減，市場出現『利多出盡』或對實質內容的質疑。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "溝通重心從「貿易協議(DEAL)」轉向「實質救濟(RELIEF)」與「行政行動(ACTION)」",
-    "深夜推文(C3)的市場恐嚇力顯著衰退，市場已適應其波動模式"
+    "DEAL 信號的市場敏感度顯著下降，不再是絕對的多頭保證",
+    "RELIEF 與 ACTION 的組合成為當前最強的動能指標",
+    "深夜推文 (C3) 的負面衝擊力正在鈍化，市場已部分免疫"
   ],
   "new_rules": [
     {
       "id": "E1_relief_action_combo",
-      "name": "救濟行動雙重奏",
+      "name": "緩解行動組合拳",
       "features": [
         "RELIEF",
         "ACTION"
       ],
       "direction": "LONG",
       "hold": 1,
-      "confidence": 0.9
+      "confidence": 0.92
     }
   ],
   "model_adjustments": {
@@ -38,7 +39,7 @@
       "C1_burst_silence": 0.5
     },
     "eliminate": [
-      "C3_night_alert (勝率僅37.5%且期望值為負，已失去預測價值)"
+      "C3_night_alert (勝率低於 40%，且樣本數過少，雜訊過大)"
     ]
   },
   "signal_confidence": {
@@ -52,22 +53,23 @@
     "score": "78/100",
     "grade": "B+",
     "priorities": [
-      "1. 重新校準 DEAL 相關信號的衰減係數",
-      "2. 強化 A3 與 D3 模型在盤前交易時段的聯動分析"
+      "1. 重新校準 DEAL 信號的權重與過濾機制",
+      "2. 強化 RELIEF 相關模型的自動執行優先級",
+      "3. 針對 C1 失敗案例引入宏觀波動率過濾器"
     ]
   },
   "today_prediction": {
     "bias": "BULLISH",
     "direction": "LONG",
     "hold_days": 1,
-    "confidence": 0.85,
+    "confidence": 0.88,
     "active_signals": [
       "RELIEF",
       "ACTION"
     ],
     "suppressing_signals": [
-      "DEAL"
+      "DEAL_FATIGUE"
     ],
-    "note": "高信心度的救濟與行動信號主導盤面，足以抵消協議信號的疲軟。"
+    "note": "RELIEF 與 ACTION 高信心度重合，且 A3 模型歷史表現優異，短期看漲動能極強。"
   }
 }
