@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-22T20:18:19Z",
+    "updated_at": "2026-12-23T19:52:05Z",
     "total_rules": 600,
     "eliminated": 0,
     "rules_with_data": 0
@@ -14708,6 +14708,36 @@
     },
     {
       "features": [
+        "open_thank_you_for_your_attention",
+        "kw_thank_you_for_your_attention",
+        "kw_signed"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "db00ab2fab97",
+      "n_cond": 3,
+      "train_trades": 7,
+      "train_win_rate": 85.7,
+      "train_avg": 0.874,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 1.072,
+      "combined_score": 92.9,
+      "origin": "crossover",
+      "born_date": "2026-12-22",
+      "weight": 1.0,
+      "parents": [
+        "kw_signed+kw_tariffs",
+        "kw_perfect+kw_thank_you_for_your_attention"
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
+    },
+    {
+      "features": [
         "kw_signed",
         "kw_tariffs"
       ],
@@ -14874,36 +14904,6 @@
       "born_date": "2026-03-21",
       "weight": 1.0,
       "parent": "kw_china+kw_thank_you_for_your_attention+open_inflation",
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_tariffs",
-        "open_thank_you_for_your_attention",
-        "kw_inflation"
-      ],
-      "direction": "LONG",
-      "hold": 3,
-      "id": "ced990385852",
-      "n_cond": 3,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 1.612,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.35,
-      "combined_score": 91.7,
-      "origin": "crossover",
-      "born_date": "2026-04-13",
-      "weight": 1.0,
-      "parents": [
-        "both_tariff_and_deal+kw_tariffs",
-        "kw_inflation+kw_trillion"
-      ],
       "learn_stats": {
         "correct": 0,
         "wrong": 0,
