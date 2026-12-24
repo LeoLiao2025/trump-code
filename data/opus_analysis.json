@@ -1,72 +1,59 @@
 {
-  "date": "2026-12-23",
-  "analyzed_at": "2026-12-23T19:52:28Z",
+  "date": "2026-12-24",
+  "analyzed_at": "2026-12-24T19:53:03Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "ENERGY_DOMINANCE",
-    "INFRASTRUCTURE_SPENDING",
-    "SPECIFIC_TICKER_MENTION"
+    "HOLIDAY_TRUCE",
+    "SEASONAL_PUMP"
   ],
   "error_analysis": {
-    "C1_burst_silence": "市場對『長沉默』的解讀已從『利空出盡』轉向『政策真空期的不確定性』，導致預期落空。",
-    "A2_deal_bullish": "『DEAL』關鍵字出現頻率過高導致邊際效應遞減，缺乏具體條款支持時，市場視為口頭干預而非實質利多。"
+    "C1_burst_silence": "市場對『沉默』的解讀已從利空出盡轉向對潛在政策黑箱的恐懼，導致預測方向與實際走勢背離。",
+    "A2_deal_bullish": "口頭承諾的邊際效用嚴重遞減，缺乏具體執行細節的 DEAL 關鍵字已無法支撐多頭情緒。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "情緒反應從『關鍵字驅動』轉向『具體行動(ACTION)驅動』",
-    "深夜推文的負面衝擊力正在減弱，市場對跳空缺口的修復速度加快"
+    "市場對情緒化關鍵字（如 DEAL）的敏感度下降，轉向對具體行動（ACTION）的反應",
+    "深夜推文的衝擊力因市場疲勞而顯著鈍化"
   ],
   "new_rules": [
     {
-      "id": "E1_relief_action_sync",
-      "name": "救濟行動同步規則",
+      "id": "E1_holiday_relief",
+      "name": "節慶緩解規則",
       "features": [
         "RELIEF",
-        "ACTION"
+        "HOLIDAY_CONTEXT"
       ],
       "direction": "LONG",
       "hold": 1,
       "confidence": 0.88
-    },
-    {
-      "id": "E2_volume_reversal",
-      "name": "放量反轉規則",
-      "features": [
-        "D3_volume_spike",
-        "NEGATIVE_SENTIMENT"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "confidence": 0.75
     }
   ],
   "model_adjustments": {
     "increase_weight": {
-      "A3_relief_rocket": 1.4,
-      "D3_volume_spike": 1.2,
-      "D2_sig_change": 1.1
+      "A3_relief_rocket": 1.25,
+      "D3_volume_spike": 1.15
     },
     "decrease_weight": {
-      "C1_burst_silence": 0.5,
-      "A2_deal_bullish": 0.6
+      "A2_deal_bullish": 0.6,
+      "C1_burst_silence": 0.5
     },
     "eliminate": [
-      "C3_night_alert (勝率低於40%且期望值為負)"
+      "C3_night_alert (期望值持續為負且勝率低於 40%)"
     ]
   },
   "signal_confidence": {
     "ACTION": 0.95,
     "RELIEF": 0.95,
     "TARIFF": 0.7,
-    "CHINA": 0.6,
-    "DEAL": 0.55
+    "DEAL": 0.45,
+    "CHINA": 0.6
   },
   "system_health": {
     "score": "72/100",
     "grade": "B",
     "priorities": [
-      "1. 立即調降 C1 與 A2 模型的權重以防止連續虧損",
-      "2. 針對 A3 模型進行參數優化以應對樣本數不足的問題"
+      "1. 修正 DEAL 關鍵字的權重衰減算法",
+      "2. 整合宏觀經濟指標作為 C1 模型的過濾器"
     ]
   },
   "today_prediction": {
@@ -79,8 +66,8 @@
       "ACTION"
     ],
     "suppressing_signals": [
-      "TARIFF_ONLY"
+      "NONE"
     ],
-    "note": "高信心度信號 RELIEF 與 ACTION 同時觸發，且 A3 模型近期表現極佳，建議做多。"
+    "note": "聖誕前夕的高信心 RELIEF 信號觸發 A3 模型，預期盤後至隔日開盤有強勁表現。"
   }
 }
