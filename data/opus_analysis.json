@@ -1,73 +1,88 @@
 {
-  "date": "2026-12-24",
-  "analyzed_at": "2026-12-24T19:53:03Z",
+  "date": "2026-12-25",
+  "analyzed_at": "2026-12-25T19:40:17Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "HOLIDAY_TRUCE",
-    "SEASONAL_PUMP"
+    "MAGA_STRENGTH",
+    "MARKET_WIN",
+    "VETO_THREAT"
   ],
   "error_analysis": {
-    "C1_burst_silence": "市場對『沉默』的解讀已從利空出盡轉向對潛在政策黑箱的恐懼，導致預測方向與實際走勢背離。",
-    "A2_deal_bullish": "口頭承諾的邊際效用嚴重遞減，缺乏具體執行細節的 DEAL 關鍵字已無法支撐多頭情緒。"
+    "C1_burst_silence": "沉默期不再代表情緒冷卻，市場在長沉默期間累積了更多對政策不確定性的恐懼，導致後續反彈力道被抵銷。",
+    "A2_deal_bullish": "DEAL 關鍵字出現頻率過高導致邊際效應遞減，市場對口頭協議的信任度下降，缺乏實質細節支撐。"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "市場對情緒化關鍵字（如 DEAL）的敏感度下降，轉向對具體行動（ACTION）的反應",
-    "深夜推文的衝擊力因市場疲勞而顯著鈍化"
+    "市場反應重心從『政策內容』轉向『情緒宣洩與緩解』",
+    "DEAL 關鍵字的利多敏感度顯著弱化",
+    "盤前 RELIEF 信號與成交量暴增的關聯性增強"
   ],
   "new_rules": [
     {
-      "id": "E1_holiday_relief",
-      "name": "節慶緩解規則",
+      "id": "E1_relief_vol",
+      "name": "緩解放量組合規則",
       "features": [
         "RELIEF",
-        "HOLIDAY_CONTEXT"
+        "VOLUME_SPIKE"
       ],
       "direction": "LONG",
       "hold": 1,
       "confidence": 0.88
+    },
+    {
+      "id": "E2_deal_fatigue",
+      "name": "協議疲勞修正",
+      "features": [
+        "DEAL",
+        "LOW_VOLATILITY"
+      ],
+      "direction": "NEUTRAL",
+      "hold": 1,
+      "confidence": 0.65
     }
   ],
   "model_adjustments": {
     "increase_weight": {
-      "A3_relief_rocket": 1.25,
-      "D3_volume_spike": 1.15
+      "A3_relief_rocket": 1.3,
+      "D3_volume_spike": 1.2,
+      "D2_sig_change": 1.1
     },
     "decrease_weight": {
-      "A2_deal_bullish": 0.6,
-      "C1_burst_silence": 0.5
+      "A2_deal_bullish": 0.5,
+      "C1_burst_silence": 0.4
     },
     "eliminate": [
-      "C3_night_alert (期望值持續為負且勝率低於 40%)"
+      "C3_night_alert (勝率低於 40% 且預期報酬為負)"
     ]
   },
   "signal_confidence": {
-    "ACTION": 0.95,
-    "RELIEF": 0.95,
-    "TARIFF": 0.7,
+    "RELIEF": 0.98,
+    "ACTION": 0.96,
+    "TARIFF": 0.75,
     "DEAL": 0.45,
-    "CHINA": 0.6
+    "CHINA": 0.62
   },
   "system_health": {
     "score": "72/100",
     "grade": "B",
     "priorities": [
-      "1. 修正 DEAL 關鍵字的權重衰減算法",
-      "2. 整合宏觀經濟指標作為 C1 模型的過濾器"
+      "1. 重新校準 C1 沉默過濾機制，引入外部波動率指標",
+      "2. 移除負期望值模型 C3 並清理冗餘規則",
+      "3. 強化盤前信號與開盤跳空缺口的交叉驗證"
     ]
   },
   "today_prediction": {
     "bias": "BULLISH",
     "direction": "LONG",
     "hold_days": 1,
-    "confidence": 0.85,
+    "confidence": 0.82,
     "active_signals": [
-      "RELIEF",
-      "ACTION"
+      "A3_relief_rocket",
+      "D3_volume_spike"
     ],
     "suppressing_signals": [
-      "NONE"
+      "A2_deal_bullish"
     ],
-    "note": "聖誕前夕的高信心 RELIEF 信號觸發 A3 模型，預期盤後至隔日開盤有強勁表現。"
+    "note": "當前市場處於極度敏感期，盤前 RELIEF 信號配合成交量暴增是目前最強的做多路徑。"
   }
 }
