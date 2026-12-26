@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-25T19:39:53Z",
-    "evolved_rules_added": 48
+    "last_evolution": "2026-12-26T18:42:45Z",
+    "evolved_rules_added": 47
   },
   "rules": [
     {
@@ -13344,6 +13344,36 @@
       "parents": [
         "kw_interest_rate+open_tariff",
         "kw_economy+kw_interest_rate"
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
+    },
+    {
+      "features": [
+        "kw_beautiful",
+        "open_thank_you_for_your_attention",
+        "kw_jobs"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "dd094d6a0324",
+      "n_cond": 3,
+      "train_trades": 8,
+      "train_win_rate": 100.0,
+      "train_avg": 2.796,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 1.01,
+      "combined_score": 100.0,
+      "origin": "crossover",
+      "born_date": "2026-12-26",
+      "weight": 1.0,
+      "parents": [
+        "is_friday+kw_beautiful",
+        "kw_inflation+open_china"
       ]
     },
     {
@@ -13542,7 +13572,12 @@
       "parents": [
         "open_ban+open_president_of_the_united_states",
         "is_friday+kw_economy"
-      ]
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [
@@ -14866,35 +14901,6 @@
       "parents": [
         "kw_tariffs_2plus+open_thank_you_for_your_attention",
         "kw_china+open_india"
-      ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_oil",
-        "is_friday"
-      ],
-      "direction": "LONG",
-      "hold": 1,
-      "id": "5483466f3955",
-      "n_cond": 2,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 0.717,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.789,
-      "combined_score": 91.7,
-      "origin": "crossover",
-      "born_date": "2026-03-18",
-      "weight": 1.0,
-      "parents": [
-        "is_friday+open_tariff",
-        "kw_oil+kw_russia"
       ],
       "learn_stats": {
         "correct": 0,
