@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-26T18:42:45Z",
-    "evolved_rules_added": 47
+    "last_evolution": "2026-12-27T18:46:43Z",
+    "evolved_rules_added": 48
   },
   "rules": [
     {
@@ -13374,7 +13374,12 @@
       "parents": [
         "is_friday+kw_beautiful",
         "kw_inflation+open_china"
-      ]
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [
