@@ -1,88 +1,84 @@
 {
-  "date": "2026-12-27",
-  "analyzed_at": "2026-12-27T18:47:07Z",
+  "date": "2026-12-28",
+  "analyzed_at": "2026-12-28T23:43:52Z",
   "analyzed_by": "gemini-3-flash-preview",
   "missed_signals": [
-    "RELIEF_ACTION_COMBO",
-    "MACRO_DUMP_PRECURSOR",
-    "VOLATILITY_CLIMAX"
+    "FED_CRITICISM",
+    "MARKET_PUMP_BRAG"
   ],
   "error_analysis": {
-    "C1_burst_silence": "市場對『沉默』的解讀已從『利空出盡』轉向『政策真空期的不確定性』，導致長沉默後的做多策略在 2026 年多次失效。",
-    "A2_deal_bullish": "『DEAL』關鍵字邊際效用嚴重遞減，市場對口頭承諾產生免疫，缺乏實質簽署證據時，多頭動能無法維持。"
+    "C1_burst_silence": "市場在長期沉默後對不確定性的恐懼超過了對利多的預期，導致反向跳空",
+    "A2_deal_bullish": "DEAL 關鍵字出現邊際效用遞減，市場將其視為利多出盡的訊號而非起漲點"
   },
   "pattern_shift_detected": true,
   "pattern_changes": [
-    "市場反應邏輯從『關鍵字驅動』轉向『發文頻率與情緒極值驅動』",
-    "DEAL 訊號的可靠性被 RELIEF 訊號全面取代",
-    "深夜推文的負面衝擊力正在減弱，市場趨於鈍化"
+    "DEAL 訊號的市場反應時間縮短，且容易出現假突破",
+    "深夜推文 (C3) 的恐慌效應正在鈍化，市場已產生抗體"
   ],
   "new_rules": [
     {
-      "id": "E1_panic_rebound",
-      "name": "恐慌頂部反轉",
+      "id": "E1_relief_action_sync",
+      "name": "紓困行動同步規則",
       "features": [
-        "D3_volume_spike",
-        "A3_relief_rocket"
+        "RELIEF",
+        "ACTION"
       ],
       "direction": "LONG",
       "hold": 1,
       "confidence": 0.88
     },
     {
-      "id": "E2_deal_fatigue",
-      "name": "協議疲勞放空",
+      "id": "E2_tariff_deal_reversal",
+      "name": "關稅轉協議反轉",
       "features": [
-        "A2_deal_bullish",
-        "low_volume"
+        "TARIFF",
+        "DEAL"
       ],
-      "direction": "SHORT",
-      "hold": 1,
-      "confidence": 0.65
+      "direction": "LONG",
+      "hold": 3,
+      "confidence": 0.75
     }
   ],
   "model_adjustments": {
     "increase_weight": {
-      "A3_relief_rocket": 1.3,
-      "D3_volume_spike": 1.25,
-      "D2_sig_change": 1.1
+      "A3_relief_rocket": 1.25,
+      "D3_volume_spike": 1.15
     },
     "decrease_weight": {
-      "A2_deal_bullish": 0.5,
-      "C1_burst_silence": 0.4
+      "A2_deal_bullish": 0.7,
+      "C1_burst_silence": 0.65
     },
     "eliminate": [
-      "C3_night_alert (勝率 37.5% 低於隨機水平且期望值為負)"
+      "C3_night_alert (勝率過低且期望值為負)"
     ]
   },
   "signal_confidence": {
     "ACTION": 0.95,
     "RELIEF": 0.95,
     "TARIFF": 0.7,
-    "DEAL": 0.45,
+    "DEAL": 0.5,
     "CHINA": 0.6
   },
   "system_health": {
     "score": "72/100",
     "grade": "B",
     "priorities": [
-      "1. 立即調降 C1 與 A2 模型的權重以防止連續虧損",
-      "2. 強化 A3 與 D3 的複合觸發邏輯",
-      "3. 引入發文間隔時間 (Inter-arrival time) 作為新的特徵維度"
+      "1. 修正 C1 模型在極端波動市況下的過濾機制",
+      "2. 強化 A3 模型與盤前交易量的關聯分析"
     ]
   },
   "today_prediction": {
     "bias": "BULLISH",
     "direction": "LONG",
     "hold_days": 1,
-    "confidence": 0.78,
+    "confidence": 0.85,
     "active_signals": [
-      "A3_relief_rocket",
-      "D3_volume_spike"
+      "RELIEF",
+      "ACTION"
     ],
     "suppressing_signals": [
-      "A2_deal_bullish_decay"
+      "TARIFF"
     ],
-    "note": "高勝率模型 A3 與 D3 訊號共振，顯示市場處於恐慌後的報復性反彈區間。"
+    "note": "A3 與 B3 模型共振，RELIEF 訊號極強，預期盤中將有強勁拉升。"
   }
 }
