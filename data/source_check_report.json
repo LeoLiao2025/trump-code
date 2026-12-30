@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-29T21:07:05Z",
+  "timestamp": "2026-12-30T20:38:16Z",
   "sources": {
     "cnn": {
       "status": "ok",
-      "count": 9966,
+      "count": 9968,
       "error": null
     },
     "trumpstruth": {
@@ -24,7 +24,7 @@
   },
   "merge": {
     "primary_source": "cnn",
-    "total_posts": 9966,
+    "total_posts": 9968,
     "added_from_others": 0
   }
 }
