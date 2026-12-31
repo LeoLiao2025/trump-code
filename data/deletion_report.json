@@ -1,31 +1,19 @@
 {
-  "timestamp": "2026-12-30T20:35:13Z",
+  "timestamp": "2026-12-31T20:48:45Z",
   "sources_used": [
     "cnn",
     "own"
   ],
-  "total_unique_posts": 22328,
+  "total_unique_posts": 22331,
   "in_all_sources": 9,
-  "partial_match": 22319,
+  "partial_match": 22322,
   "new_deletions": 0,
   "total_known_deletions": 0,
   "partial_details": [
     {
-      "content_preview": "Two months ago the Fake News said I was tied in New Hampshire, and despite only a tiny sampling, it was a poll heard aro",
-      "created_at": "2022-08-19T14:32:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/108850968824872181",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "Jonathan Turley: \"It appears that everyone was in on the trick: the U.S. government, the media, even foreign governments",
-      "created_at": "2025-08-01T12:14:28.420Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114953451498807072",
+      "content_preview": "So, there you have it, the meeting went well, most points were agreed to, but the only point that really mattered, NUCLE",
+      "created_at": "2026-04-12T15:30:27.303Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/116392448970133700",
       "present_in": [
         "cnn"
       ],
@@ -35,21 +23,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://www.mediaite.com/tv/cnns-elie-honig-predicts-the-intermixing-political-fortunes-with-prosecution-of-trump-will-b",
-      "created_at": "2023-08-04T19:23:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110833921308822711",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117486889343064879TO THE GREAT PEOPLE OF MISSOURI, GET OUT AN",
-      "created_at": "2026-10-22T22:27:31.544Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/117486914865839762",
+      "content_preview": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/116428368589554834A RIGGED ELECTION!!!",
+      "created_at": "2026-04-18T23:45:43.469Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/116428370306928773",
       "present_in": [
         "cnn"
       ],
@@ -59,21 +35,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "Thank you to Great Patriot Salena Zito for this wonderful article! President DONALD J. TRUMPhttps://www.washingtonexamin",
-      "created_at": "2026-05-19T01:52:56.872Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/116598739883570394",
-      "present_in": [
-        "cnn"
-      ],
-      "missing_from": [
-        "own"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "The First Amendment wins! https://www.breitbart.com/politics/2022/12/15/trump-unveils-free-speech-policy-plan-shatter-le",
-      "created_at": "2022-12-16T16:30:00.000Z",
-      "url": "https://truthsocial.com/@JimJordan/109525480901732876",
+      "content_preview": "https://www.rsbnetwork.com/news/a-night-to-remember-trumps-2024-campaign-announcement-stirs-patriotism-inspiration/",
+      "created_at": "2022-11-17T22:48:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109362762781255472",
       "present_in": [
         "own"
       ],
@@ -83,9 +47,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://www.axios.com/2025/03/21/johnson-johnson-55-billion-us-investment",
-      "created_at": "2025-03-21T13:02:45.363Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114200554069215571",
+      "content_preview": "https://truthsocial.com/users/lauramarks/statuses/116553381753696135",
+      "created_at": "2026-05-11T02:29:51.488Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/116553586537498656",
       "present_in": [
         "cnn"
       ],
@@ -95,9 +59,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://www.foxnews.com/politics/trumps-unusual-role-midterm-convention",
-      "created_at": "2026-09-08T21:59:09.549Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/117237661666465958",
+      "content_preview": "Trump ambassador vows NATO-like reforms to UN after terror scandal: 'Clean this place up': https://justthenews.com/gover",
+      "created_at": "2026-09-07T00:49:28.500Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/117227006754823934",
       "present_in": [
         "cnn"
       ],
@@ -107,9 +71,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://www.rsbnetwork.com/news/trump-to-packed-house-were-going-to-all-become-the-47th-president-of-the-united-states/",
-      "created_at": "2023-04-21T20:50:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110239719175104387",
+      "content_preview": "…Durham owes SPEED and ACCURACY to the American People.",
+      "created_at": "2022-08-30T17:54:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/108914046892336162",
       "present_in": [
         "own"
       ],
@@ -119,9 +83,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "“Unprecedented to go after a former President. You need more! You’re going to need an actual case, well, unless you have",
-      "created_at": "2023-08-14T11:52:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110888768733919221",
+      "content_preview": "Statement on Democrats' 4th indictment of President Trump:",
+      "created_at": "2023-08-15T00:36:00.000Z",
+      "url": "https://truthsocial.com/@mrddmia/110891775343291462",
       "present_in": [
         "own"
       ],
@@ -131,9 +95,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "Kevin Marino Cabrera is a fearless America First Conservative who has demonstrated his dedication to the MAGA movement. ",
-      "created_at": "2024-01-24T22:44:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111814526739335747",
+      "content_preview": "Our movement is popular because people can't stand to see what's happening to our country. - President @realDonaldTrump",
+      "created_at": "2023-09-15T23:20:00.000Z",
+      "url": "https://truthsocial.com/@realamericasvoice/111072668007076773",
       "present_in": [
         "own"
       ],
@@ -143,57 +107,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://justthenews.com/accountability/political-ethics/least-6-suspicious-activity-reports-linked-joe-bidens-address-ro",
-      "created_at": "2023-12-30T11:47:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111670383301854422",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "Congressman Troy Balderson is doing a terrific job representing Ohio’s 12th Congressional District. Troy is fighting to ",
-      "created_at": "2024-03-17T20:12:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/112113794228178353",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "Tucker Carlson brings the TRUTH about Jan. 6 to the American peoplehttps://www.rsbnetwork.com/news/tucker-carlson-brings",
-      "created_at": "2023-03-08T11:17:00.000Z",
-      "url": "https://truthsocial.com/@RSBN/109988559867438492",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "The hateful Deep State wants this country to BURN. Today they didn’t just indict President Trump, they attacked EVERY ON",
-      "created_at": "2023-03-30T17:39:00.000Z",
-      "url": "https://truthsocial.com/@RonnyJacksonTX/110114399101197992",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "I am pleased to announce that Bernie Navarro will serve as the next Ambassador to the Republic of Peru. Bernie is a High",
-      "created_at": "2025-05-22T22:36:45.356Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114553874373379109",
+      "content_preview": "RT @RealRogerStonePresident Trump Has Achieved Peace Between:–India & Pakistan–Israel & Iran (Ceasefire)–Serbia & Kosovo",
+      "created_at": "2025-08-18T01:48:40.119Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/115047250010052256",
       "present_in": [
         "cnn"
       ],
@@ -203,33 +119,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://www.rsbnetwork.com/news/trump-speaks-to-nra-members-your-second-amendment-will-always-be-safe-with-me-as-your-pr",
-      "created_at": "2024-02-09T23:31:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111905307982742815",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "“Donald Trump’s Historic Polling Lead Over GOP Rivals” https://www.newsweek.com/donald-trump-historic-polling-lead-gop-r",
-      "created_at": "2023-09-15T16:07:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111070965853161530",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ],
-      "truth_social_status": "blocked"
-    },
-    {
-      "content_preview": "Scott Bedke has been a tremendous Lieutenant Governor of Idaho, a place I love and WON BIG in 2016, 2020, and 2024! A ve",
-      "created_at": "2026-05-18T17:36:42.675Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/116596788604142327",
+      "content_preview": "The U.S.A. has total control over the Strait of Hormuz. I THINK WE WILL KEEP IT! Our Naval Blockade is being called, by ",
+      "created_at": "2026-08-12T14:31:09.583Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/117083017680231697",
       "present_in": [
         "cnn"
       ],
@@ -239,9 +131,9 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "NASA Mission Control yesterday! President DONALD J. TRUMP",
-      "created_at": "2026-08-29T15:16:26.876Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/117179455037482321",
+      "content_preview": "It is my Great Honor to endorse America First Patriot, Max Engling, who is running to be the next Secretary of State of ",
+      "created_at": "2026-11-03T00:13:28.426Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/117549616885070091",
       "present_in": [
         "cnn"
       ],
@@ -251,152 +143,117 @@
       "truth_social_status": "blocked"
     },
     {
-      "content_preview": "I believe we have a compromised president. He was bribed, and now he’s being blackmailed. He’s a Manchurian Candidate. T",
-      "created_at": "2023-08-15T16:22:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110895495807740380",
+      "content_preview": "People are wasting money if the support Karl Rove or Club For No Growth. “Club” was only successful when they asked to w",
+      "created_at": "2023-01-29T19:16:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109775277449069772",
       "present_in": [
         "own"
       ],
       "missing_from": [
         "cnn"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "Prime Minister Nikol Pashinyan, of Armenia, a great friend and Leader, is making his Country strong, wealthy, and very s",
-      "created_at": "2026-05-27T22:54:22.819Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/116648998520896910",
+      "content_preview": "Ex-MAGA influencers lose clout in election primaries, but Trump still a difference maker: https://justthenews.com/govern",
+      "created_at": "2026-03-05T04:22:45.544Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/116174655687493686",
       "present_in": [
         "cnn"
       ],
       "missing_from": [
         "own"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "This Georgia case is ridiculous, a strictly political continuation of the greatest Witch Hunt of all time. Now you have ",
-      "created_at": "2023-02-22T11:22:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/109909310069862367",
+      "content_preview": "Polls can be worse than the written word. The new Quinnipiac Poll that has me 2 points behind Biden is FAKE, because the",
+      "created_at": "2023-03-29T15:54:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/110108322995860152",
       "present_in": [
         "own"
       ],
       "missing_from": [
         "cnn"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "CROOKED JOE BIDEN IS THE WEAKEST, MOST INCOMPETENT, AND MOST DISHONEST PRESIDENT IN THE HISTORY OF THE UNITED STATES BUT",
-      "created_at": "2024-05-15T23:09:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/112448568528065509",
+      "content_preview": "WE ALL KNOW THE TRUTH!",
+      "created_at": "2024-05-07T09:13:00.000Z",
+      "url": "https://truthsocial.com/@1776WeThePeople1776/112399980246630704",
       "present_in": [
         "own"
       ],
       "missing_from": [
         "cnn"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "Everybody knows the Crooked Joe Biden FBI didn't do what they should have with respect to the Lunatic who shot me in But",
-      "created_at": "2026-09-15T15:28:43.283Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/117275762575563311",
+      "content_preview": "I am sending Secretary of the Treasury Scott Bessent to Ukraine to meet President Zelensky. This War MUST and WILL END S",
+      "created_at": "2025-02-11T16:49:59.888Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/113986279826269375",
       "present_in": [
         "cnn"
       ],
       "missing_from": [
         "own"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "https://dailycaller.com/2025/02/16/opinion-you-may-have-missed-this-but-california-dodged-a-serious-bullet-with-trump-to",
-      "created_at": "2025-03-09T13:49:43.071Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114132791005854364",
+      "content_preview": "The Democrat inspired and “controlled” Congressional Budget Office (CBO) purposefully gave us an EXTREMELY LOW level of ",
+      "created_at": "2025-05-30T16:29:01.889Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/114597726905289988",
       "present_in": [
         "cnn"
       ],
       "missing_from": [
         "own"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "Trump Tours Pharmaceutical Manufacturing Site in Cincinnati, Gives Update on Iran: 'Way Ahead of Schedule': https://www.",
-      "created_at": "2026-04-18T02:27:59.152Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/116423346036127010",
+      "content_preview": "\"Treasury Sanctions Major Russian Oil Companies, Calls on Moscow to Immediately Agree to Ceasefire\"",
+      "created_at": "2025-10-22T20:57:01.149Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/115419815673188246",
       "present_in": [
         "cnn"
       ],
       "missing_from": [
         "own"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "Does anybody really believe I lost Georgia? I DON’T!",
-      "created_at": "2023-08-30T16:30:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110980459548323168",
+      "content_preview": "https://www.toddstarnes.com/politics/crowd-roars-when-starnes-says-this-about-trump/",
+      "created_at": "2023-07-15T15:19:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/110719713671281032",
       "present_in": [
         "own"
       ],
       "missing_from": [
         "cnn"
-      ]
+      ],
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "“Why, in the Coming Election, the 2020 Result Needs To Be Undone, Not Replicated“",
-      "created_at": "2023-12-26T14:34:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111648391271366028",
+      "content_preview": "https://www.breitbart.com/clips/2023/08/15/mark-levin-on-trump-indictment-stalin-would-be-proud-im-sure-putin-is-proud/",
+      "created_at": "2023-08-16T13:48:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/110900549375750735",
       "present_in": [
         "own"
       ],
       "missing_from": [
         "cnn"
-      ]
-    },
-    {
-      "content_preview": "Let me get this straight.Biden is too cognitively impaired to be charged with a crime, but he’s not too cognitively impa",
-      "created_at": "2024-02-08T16:12:00.000Z",
-      "url": "https://truthsocial.com/@WesleyHuntTX/111897920856387992",
-      "present_in": [
-        "own"
       ],
-      "missing_from": [
-        "cnn"
-      ]
+      "truth_social_status": "blocked"
     },
     {
-      "content_preview": "JOE BIDEN IS NOT TOO OLD TO BE PRESIDENT - NOT EVEN CLOSE - BUT HE IS TOO INCOMPETENT AND CORRUPT!",
-      "created_at": "2024-05-19T21:14:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/112470764194243010",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ]
-    },
-    {
-      "content_preview": "https://www.washingtontimes.com/news/2023/mar/17/weaponization-legal-system-reaches-new-level/",
-      "created_at": "2023-03-18T01:04:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110042536250981938",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ]
-    },
-    {
-      "content_preview": "Doug Collins, Fox News: “Number one we should have never been here to start with. This is a prosecution in search of a c",
-      "created_at": "2024-05-29T11:57:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/112525196036758721",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ]
-    },
-    {
-      "content_preview": "It is my Great Honor to nominate Chad Meredith to serve as a Judge on the United States District Court for the Eastern D",
-      "created_at": "2025-06-19T01:38:36.111Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114707471801579663",
+      "content_preview": "RT @rapidresponse47President @realDonaldTrump: \"My position is very simple: the world's number one sponsor of terror can",
+      "created_at": "2025-09-23T21:29:40.081Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/115255737062768438",
       "present_in": [
         "cnn"
       ],
@@ -405,20 +262,9 @@
       ]
     },
     {
-      "content_preview": "Italy wasn't there for us, we won't be there for them! President DONALD J. TRUMPhttps://www.theguardian.com/world/2026/m",
-      "created_at": "2026-04-16T21:19:40.212Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/116416471379285688",
-      "present_in": [
-        "cnn"
-      ],
-      "missing_from": [
-        "own"
-      ]
-    },
-    {
-      "content_preview": "Join me tonight in Latrobe, Pennsylvania—LIVE at 7:00 PM EDT. Will be on @RSBN, @NewsMax, @OAN, @realamericasvoice, and ",
-      "created_at": "2022-11-05T11:05:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/109291812368386971",
+      "content_preview": "https://plus.thebulwark.com/p/lose-our-number-nikki-haley-suddenly?utm_campaign=email-post-title",
+      "created_at": "2024-02-20T12:50:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/111965073894582925",
       "present_in": [
         "own"
       ],
@@ -427,20 +273,9 @@
       ]
     },
     {
-      "content_preview": "I just returned from a tour of various Statues, Monuments, Fountains and, most importantly, an old and run down Golf Cou",
-      "created_at": "2026-06-28T18:42:46.338Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/116829203090822692",
-      "present_in": [
-        "cnn"
-      ],
-      "missing_from": [
-        "own"
-      ]
-    },
-    {
-      "content_preview": "https://www.foxbusiness.com/video/6332383527112",
-      "created_at": "2023-08-13T16:24:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110884176006300951",
+      "content_preview": "Page 1. The Special “Prosecutor” assigned to the “get Trump case,” Jack Smith(?), is a Trump Hating THUG whose wife is a",
+      "created_at": "2023-01-12T08:08:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109676391564538343",
       "present_in": [
         "own"
       ],
@@ -449,20 +284,9 @@
       ]
     },
     {
-      "content_preview": "WE WILL NEVER FORGET!",
-      "created_at": "2023-09-11T09:02:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111046645697301790",
-      "present_in": [
-        "own"
-      ],
-      "missing_from": [
-        "cnn"
-      ]
-    },
-    {
-      "content_preview": "Environmental Protection Agency Administrator, Lee Zeldin: \"We want to power the great American comeback, which means cl",
-      "created_at": "2025-08-20T14:18:42.032Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/115061523871381886",
+      "content_preview": "https://www.foxnews.com/politics/fema-not-good-trump-announces-agency-overhaul-during-visit-north-carolina",
+      "created_at": "2025-01-24T17:13:24.477Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/113884450290161632",
       "present_in": [
         "cnn"
       ],
@@ -471,9 +295,9 @@
       ]
     },
     {
-      "content_preview": "It’s Raining: choose your fighter",
-      "created_at": "2022-11-08T00:36:00.000Z",
-      "url": "https://truthsocial.com/@benny/109306564091976866",
+      "content_preview": "NEW EPISODE: Tom Homan’s Indictment of the Biden Border CrisisAPPLE POD: https://podcasts.apple.com/us/podcast/tom-homan",
+      "created_at": "2023-04-25T12:29:00.000Z",
+      "url": "https://truthsocial.com/@JudicialWatch/110260400823966250",
       "present_in": [
         "own"
       ],
@@ -482,9 +306,9 @@
       ]
     },
     {
-      "content_preview": "Oil paintings.",
-      "created_at": "2023-06-24T20:44:00.000Z",
-      "url": "https://truthsocial.com/@JamesFBuckley2/110602085353157342",
+      "content_preview": "Congratulations to Mike Sapraicone on running against one of the worst Senators in the U.S. Senate, Kirsten Gillibrand. ",
+      "created_at": "2024-03-02T21:56:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/112029505593758948",
       "present_in": [
         "own"
       ],
@@ -493,20 +317,9 @@
       ]
     },
     {
-      "content_preview": "IRAN WILL NEVER REBUILD THEIR NUCLEAR FACILITIES!",
-      "created_at": "2025-06-24T11:34:53.465Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114738128058193093",
-      "present_in": [
-        "cnn"
-      ],
-      "missing_from": [
-        "own"
-      ]
-    },
-    {
-      "content_preview": "A beautiful afternoon in the Great State of New Hampshire, THANK YOU! https://rumble.com/v3v2ouy-president-trump-in-clar",
-      "created_at": "2023-11-11T16:58:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111394154491274317",
+      "content_preview": "“The Democrat Party hates America!” @marklevinshow https://rumble.com/v2wfxsq-the-democrat-party-hates-america.html",
+      "created_at": "2023-06-26T17:03:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/110612538100439674",
       "present_in": [
         "own"
       ],
@@ -515,9 +328,9 @@
       ]
     },
     {
-      "content_preview": "https://theconservativetreehouse.com/blog/2023/05/04/how-corrupt-is-our-current-situation-its-worse-than-most-can-fathom",
-      "created_at": "2023-05-06T10:53:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/110322307286324332",
+      "content_preview": "https://www.foxnews.com/politics/stefanik-hits-special-counsel-jack-smith-ethics-complaint-accuses-him-election-meddling",
+      "created_at": "2024-05-03T20:30:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/112379996098739205",
       "present_in": [
         "own"
       ],
@@ -526,20 +339,9 @@
       ]
     },
     {
-      "content_preview": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/115785988808868725",
-      "created_at": "2025-12-26T12:59:51.141Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/115785989562903976",
-      "present_in": [
-        "cnn"
-      ],
-      "missing_from": [
-        "own"
-      ]
-    },
-    {
-      "content_preview": "“Federal Judge Tosses Vindman Lawsuit Against Trump Allies” https://www.newsmax.com/newsfront/alexander-vindman-lawsuit-",
-      "created_at": "2022-11-15T01:36:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/109346435056736015",
+      "content_preview": "BIG EARLY CROWD in Warren, Michigan for President @realDonaldTrump’s rally. Speaking to attendees and there is massive e",
+      "created_at": "2022-10-01T12:29:00.000Z",
+      "url": "https://truthsocial.com/@danielbaldwin/109093962710674356",
       "present_in": [
         "own"
       ],
@@ -548,20 +350,9 @@
       ]
     },
     {
-      "content_preview": "I just concluded a very good phone call with President Xi, of China, discussing some of the intricacies of our recently ",
-      "created_at": "2025-06-05T14:46:02.049Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/114631295762726849",
-      "present_in": [
-        "cnn"
-      ],
-      "missing_from": [
-        "own"
-      ]
-    },
-    {
-      "content_preview": "A poll just came out showing that almost everyone thinks Crooked Joe Biden is too old, but they don’t think I’m too old ",
-      "created_at": "2023-09-14T08:56:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/111063609010305702",
+      "content_preview": "Just landed in the Great State of Iowa! https://ia.donaldjtrump.com/",
+      "created_at": "2023-12-02T13:35:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/111512266012402350",
       "present_in": [
         "own"
       ],
@@ -570,14 +361,223 @@
       ]
     },
     {
-      "content_preview": "Another, “I told you sooo.” The Stock Market is now, on top of everything else, CRASHING!!! One of the worst seven days ",
-      "created_at": "2022-09-13T17:19:00.000Z",
-      "url": "https://truthsocial.com/@realDonaldTrump/108993180439356764",
+      "content_preview": "This Trophy was given to me by Deutsche Bank because they were so proud of the Loan they made. They had the best Lawyers",
+      "created_at": "2023-10-12T12:38:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/111223025980502003",
       "present_in": [
         "own"
       ],
       "missing_from": [
         "cnn"
+      ]
+    },
+    {
+      "content_preview": "…And DeSanctus is right behind her!",
+      "created_at": "2023-11-28T22:46:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/111491782490146422",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "https://nypost.com/2025/02/12/opinion/trump-hasnt-created-a-constitutional-crisis-hes-teaching-dems-a-lesson/",
+      "created_at": "2025-02-15T17:46:44.607Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/114009152199572104",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "https://youtu.be/us7F6jsRpmA",
+      "created_at": "2025-04-18T00:43:20.527Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/114356191266497504",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "Prices are down, income is up, our Border is closed, gasoline is CHEAP, inflation is DEAD — Our Country is BOOMING! Comp",
+      "created_at": "2025-06-06T11:45:47.480Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/114636249329541108",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "Secretary Scott Bessent: \"President Trump is the only person in the world—only person in the world—who can stop this con",
+      "created_at": "2025-08-20T14:16:32.466Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/115061515379882720",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "https://www.realclearpolitics.com/articles/2024/03/19/its_time_for_gop_to_unite_behind_trump_150665.html",
+      "created_at": "2024-04-01T20:21:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/112198763923147989",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "There is no “crime” having to do with the storage of documents at Mar-a- Lago, only in the minds of the Radical Left Lun",
+      "created_at": "2022-10-12T21:49:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109158450495490798",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "Wow! Peter Navarro, our brilliant Harvard educated White House Trade Official who was by far the toughest advocate for T",
+      "created_at": "2022-06-04T20:51:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/108422122081166659",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "Aaron Flint will be a tremendous Congressman for the amazing people of Montana's 1st Congressional District! A Fifth Gen",
+      "created_at": "2026-10-29T22:41:45.431Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/117526606999074581",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "“Colorado Officials ‘Incorrectly’ Sent Out 30,000 Voter Registration Postcards To Noncitizens” https://www.dailywire.com",
+      "created_at": "2022-10-11T19:04:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109152137547514110",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "Stephen A. Smith is an arrogant fool, a low IQ individual. In other words, he's \"dumb as a rock,\" and totally unqualifie",
+      "created_at": "2026-06-10T10:35:28.189Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/116725365354632342",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "It’s an incredible and very beautiful thing to watch. After all these years, the purveyors of Fake News are being CRUSHE",
+      "created_at": "2023-02-01T07:41:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109789530291277293",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "“He’s Still the One” https://compactmag.com/article/he-s-still-the-one",
+      "created_at": "2022-10-04T13:21:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/109111152598104001",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "I agree!!!",
+      "created_at": "2022-08-28T22:24:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/108903785258791754",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "I am honored to have @realDonaldTrump’s COMPLETE AND TOTAL ENDORSEMENT!",
+      "created_at": "2022-06-27T11:13:00.000Z",
+      "url": "https://truthsocial.com/@blake/108550081458353269",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "JORDAN: In the SUMMER of 2016 did our government receive intelligence that suggested Secretary Clinton had approved a pl",
+      "created_at": "2023-06-21T18:52:00.000Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/110584655538152893",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "Chicago violence is unchecked and at record levels. It has never been worse! This weekend 41 people were shot, 3 DEAD. T",
+      "created_at": "2026-09-01T07:45:54.468Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/117194670372847111",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
+      ]
+    },
+    {
+      "content_preview": "How the US Ruling Class' Plot Against Trump Woke a Sleeping American Giant - my latest in @Locals https://leesmith.local",
+      "created_at": "2023-05-29T16:14:00.000Z",
+      "url": "https://truthsocial.com/@LeeSmith/110453800806212209",
+      "present_in": [
+        "own"
+      ],
+      "missing_from": [
+        "cnn"
+      ]
+    },
+    {
+      "content_preview": "I am pleased to announce that Melinda Hildebrand will serve as the next United States Ambassador to Costa Rica.Melinda i",
+      "created_at": "2025-02-06T23:01:30.365Z",
+      "url": "https://truthsocial.com/@realDonaldTrump/113959429103008524",
+      "present_in": [
+        "cnn"
+      ],
+      "missing_from": [
+        "own"
       ]
     }
   ]

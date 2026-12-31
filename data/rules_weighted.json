@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T20:35:02Z",
+    "updated_at": "2026-12-31T20:48:34Z",
     "total_rules": 600,
     "eliminated": 0,
     "rules_with_data": 0
@@ -13295,6 +13295,36 @@
     },
     {
       "features": [
+        "kw_beautiful",
+        "volume_falling_3d",
+        "kw_tariff"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "9316eca0c7b7",
+      "n_cond": 3,
+      "train_trades": 7,
+      "train_win_rate": 100.0,
+      "train_avg": 2.079,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 0.883,
+      "combined_score": 100.0,
+      "origin": "crossover",
+      "born_date": "2026-12-30",
+      "weight": 1.0,
+      "parents": [
+        "kw_corrupt+kw_tariff",
+        "kw_beautiful+kw_tariffs_2plus"
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
+    },
+    {
+      "features": [
         "open_ukraine",
         "kw_maga"
       ],
@@ -14864,33 +14894,6 @@
         "kw_dow_2plus+kw_thank_you_for_your_attention",
         "kw_ban+kw_biden"
       ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_wonderful",
-        "excl_heavy",
-        "both_tariff_and_deal"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "id": "aaddf5df27db",
-      "n_cond": 3,
-      "train_trades": 7,
-      "train_win_rate": 85.7,
-      "train_avg": 1.323,
-      "test_trades": 4,
-      "test_win_rate": 100.0,
-      "test_avg": 0.524,
-      "combined_score": 92.9,
-      "origin": "mutation_replace",
-      "born_date": "2026-10-18",
-      "weight": 1.0,
-      "parent": "both_tariff_and_deal+excl_heavy+volume_falling_3d",
       "learn_stats": {
         "correct": 0,
         "wrong": 0,
